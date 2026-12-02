@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: spring-ai-caelus-claude-mcp
+  main:
+    web-application-type: none
+    # Desliga o banner para não sujar o stdout (protocolo STDIO)
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        name: spring-ai-caelus-claude-mcp
+        version: 0.0.1
+        # Transporte STDIO explícito e desabilita as auto-configurações web
+        stdio: true
+
+# Para STDIO, o stdout é reservado ao protocolo. Desliga o log no console.
+logging:
+  level:
+    root: OFF
